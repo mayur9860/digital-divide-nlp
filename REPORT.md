@@ -87,7 +87,7 @@ Star rating provides the base label (4–5★ → positive, 1–2★ → negativ
 
 ### 5.2 Rating Distribution
 
-![Figure 1 — Rating Distribution by App](images/fig1_rating_distribution.png)
+![Figure 1 — Rating Distribution by App](fig1_rating_distribution.png)
 
 Amazon's distribution is strikingly bimodal — 52.8% one-star yet 34.1% five-star, with almost nothing in between. This points to two distinct user populations: power users who love it, and first-time or Tier-2/3 users who struggle. Flipkart and Meesho are both strongly right-skewed.
 
@@ -95,7 +95,7 @@ Amazon's distribution is strikingly bimodal — 52.8% one-star yet 34.1% five-st
 
 ### 5.3 Sentiment Breakdown
 
-![Figure 2 — Sentiment Breakdown per App](images/fig2_sentiment_breakdown.png)
+![Figure 2 — Sentiment Breakdown per App](fig2_sentiment_breakdown.png)
 
 Amazon is the only app where negative sentiment outweighs positive — 40.7% positive vs a large negative share. Flipkart and Meesho sit at over 79% positive, a roughly 40-point gap from Amazon despite all three being e-commerce platforms on the same store.
 
@@ -103,7 +103,7 @@ Amazon is the only app where negative sentiment outweighs positive — 40.7% pos
 
 ### 5.4 Complexity Complaint Effect on Ratings
 
-![Figure 3 — Rating Drop When UI-Friction Language Appears](images/fig3_complexity_effect.png)
+![Figure 3 — Rating Drop When UI-Friction Language Appears](fig3_complexity_effect.png)
 
 | App | Clean avg | Flagged avg | Drop |
 |---|:---:|:---:|:---:|
@@ -117,7 +117,7 @@ Meesho shows the steepest drop despite being the simplest app. Users who downloa
 
 ### 5.5 Tier Analysis
 
-![Figure 4 — Avg Rating by App and User Tier](images/fig4_tier_analysis.png)
+![Figure 4 — Avg Rating by App and User Tier](fig4_tier_analysis.png)
 
 The direction is consistent — Tier-2/3 users rate lower across all three apps — but the total regional-language sample of n=149 is too small for strong inference on the interaction term. The English-only scraper default is the primary cause of the imbalance.
 
@@ -160,7 +160,7 @@ Rating ~ complexity_score + is_complex_app + is_tier2 + is_complex_app × is_tie
 
 Adding app type and tier to the model nearly doubles explained variance (R² 0.031 → 0.062). The complexity score holds as a strong independent predictor — it is not just proxying for the app's general quality. The interaction term is directionally negative (complex apps hurt Tier-2/3 users more) but fails significance due to the small regional-language sample.
 
-![Figure 5 — OLS Regression Coefficients](images/fig5_regression_coefficients.png)
+![Figure 5 — OLS Regression Coefficients](fig5_regression_coefficients.png)
 
 ---
 
